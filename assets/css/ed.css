@@ -1,0 +1,56 @@
+.satay{
+    background: url("../img/chicken-satay-bg-black.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    color: var(--white);
+
+        .satay-wrapper{
+            display: flex;
+            align-items: center;
+           
+            width: 100%;
+
+            .satay-box{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+
+                .satay-info{
+                    max-width: 580px;
+                    width: 100%;
+                    padding: 1rem;
+
+                    h3{
+
+                    font-size: clamp(2rem, 10vw, 3.625rem);
+                    text-transform: uppercase;
+                    }
+
+                    p{
+                    font-size: clamp(2rem, 10vw, 1.5rem); 
+                    font-top: 2rem;  
+                    }
+
+                    satay-btn{
+                        background-color: var(--yellow);
+                        columns: var(--black);
+                        max-width: 20rem;
+                        width: 100%;
+                        height: 65px;
+                        display: inline-flex;
+                        justify-content: center;
+                        align-items: center;
+                        text-transform: uppercase;
+                        font-weight: bold;
+                        text-decoration: none;
+                        border-radius: 0.3rem;
+                        margin-top: 3.75rem;
+                    }
+                }
+
+                
+            }
+        }
+}
